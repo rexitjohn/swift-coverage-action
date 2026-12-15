@@ -38,7 +38,7 @@
   "devDependencies": {
     "@tsconfig/node20": "^20.1.11",
     "@types/node": "^26.6.12",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "typescript": "^7.0.2"
   }
 }
